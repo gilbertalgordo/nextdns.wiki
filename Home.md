@@ -12,5 +12,7 @@ https://gist.github.com/gilbertalgordo
 
 [![CodeQL](https://github.com/gilbertalgordo/nextdns/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/nextdns/actions/workflows/github-code-scanning/codeql)
 
+[![PSScriptAnalyzer](https://github.com/gilbertalgordo/nextdns/actions/workflows/powershell.yml/badge.svg)](https://github.com/gilbertalgordo/nextdns/actions/workflows/powershell.yml)
+
 
 
