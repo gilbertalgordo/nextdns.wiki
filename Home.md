@@ -3,3 +3,6 @@ Welcome to the nextdns wiki!
 https://gist.github.com/gilbertalgordo
 
 [![Build and Deploy to GKE](https://github.com/gilbertalgordo/nextdns/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/nextdns/actions/workflows/google.yml)
+
+[![PSScriptAnalyzer](https://github.com/gilbertalgordo/nextdns/actions/workflows/powershell.yml/badge.svg)](https://github.com/gilbertalgordo/nextdns/actions/workflows/powershell.yml)
+
