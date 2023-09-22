@@ -10,3 +10,7 @@ https://gist.github.com/gilbertalgordo
 
 [![pages-build-deployment](https://github.com/gilbertalgordo/nextdns/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/nextdns/actions/workflows/pages/pages-build-deployment)
 
+[![CodeQL](https://github.com/gilbertalgordo/nextdns/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/nextdns/actions/workflows/github-code-scanning/codeql)
+
+
+
